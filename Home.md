@@ -1,1 +1,1 @@
-Welcome to the blit wiki!
+Welcome to the blitz wiki!
